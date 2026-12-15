@@ -2,8 +2,8 @@ namespace Personalregister;
 
 public class Employee
 {
-    public string Name { get; }
-    public decimal Salary { get; }
+    public string Name { get; set; }
+    public decimal Salary { get; set; }
 
     public Employee(string name, decimal salary)
     {
